@@ -1,0 +1,13 @@
+# Big Data / Hadoop / Spark output folders
+*_output/
+output/
+part-*
+_SUCCESS
+*.class
+*.jar
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
